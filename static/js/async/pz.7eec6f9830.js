@@ -1,0 +1,2 @@
+"use strict";(globalThis.rspackChunkfrontend||=[]).push([["pz"],{Xve(e,s,t){t.r(s);var u=t("X"),n=t("uz"),o=t("lZ"),r=t("QB"),c=t("z5");function l(){let{isLoggedIn:e,courseId:s}=(0,c.w)(),t=(0,o.Zp)();return(0,n.useEffect)(()=>{e&&(void 0!==s?t(`/courses/${s}`):t("/welcome"))},[s,t,e]),(0,u.jsx)(r.sv,{})}s.default=l,t.d(s,{},{Component:l})}}]);
+//# sourceMappingURL=pz.7eec6f9830.js.map
