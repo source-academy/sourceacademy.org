@@ -1,0 +1,2 @@
+"use strict";(globalThis.rspackChunkfrontend||=[]).push([["va"],{JrE(e,t,a){var n=a("X"),r=a("lZ"),l=a("VqB"),s=a("ki"),o=a("z5"),u=a("uZ");t.default=function(){let{courseId:e}=(0,r.g)(),{role:t,enableGame:a,assessmentConfigurations:c}=(0,o.w)(),p=`/courses/${e}`;return a?(0,n.jsx)(l.C5,{to:`${p}/game`,replace:!0}):c&&c.length>0?(0,n.jsx)(l.C5,{to:`${p}/${(0,u.zS)(c[0].type)}`,replace:!0}):t===s.Xh.Admin?(0,n.jsx)(l.C5,{to:`${p}/adminpanel`,replace:!0}):(0,n.jsx)(l.C5,{to:`${p}/not-found`,replace:!0})}}}]);
+//# sourceMappingURL=va.ae2ef77691.js.map
