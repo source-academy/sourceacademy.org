@@ -1,0 +1,2 @@
+"use strict";(globalThis.rspackChunkfrontend||=[]).push([["apu"],{sBI(e,s,t){t.r(s),t.d(s,{Component:()=>p});var u=t("X"),n=t("uz"),o=t("lZ"),r=t("VqB"),c=t("z5"),l=t("vg");let p=function(){let{isLoggedIn:e,courseId:s}=(0,c.w)(),t=(0,o.Zp)();return(0,n.useEffect)(()=>{e&&(void 0!==s?t((0,l.K)(s).course):t("/welcome"))},[s,t,e]),(0,u.jsx)(r.sv,{})}}}]);
+//# sourceMappingURL=apu.3f5742f09b.js.map
